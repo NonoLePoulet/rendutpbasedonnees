@@ -3,8 +3,20 @@
     "locations confirmées (10 unités, 50 clients)": 10,
     "table large : colonnes d'attributs": 18,
     "table large : cases vides (%)": 82.1,
-    "recherche à 3 critères, table large (ms)": 5.216,
-    "recherche à 3 critères, EAV (ms)": 8.611,
-    "jointures en EAV pour 3 critères": 3
+    "recherche à 3 critères, table large (ms)": 4.574,
+    "recherche à 3 critères, EAV (ms)": 7.486,
+    "jointures en EAV pour 3 critères": 3,
+    "expérience : EAV à 1 critère(s) (ms)": 8.304,
+    "expérience : table large à 1 critère(s) (ms)": 4.927,
+    "expérience : résultats à 1 critère(s)": 1019,
+    "expérience : EAV à 2 critère(s) (ms)": 5.847,
+    "expérience : table large à 2 critère(s) (ms)": 4.849,
+    "expérience : résultats à 2 critère(s)": 720,
+    "expérience : EAV à 3 critère(s) (ms)": 8.206,
+    "expérience : table large à 3 critère(s) (ms)": 4.96,
+    "expérience : résultats à 3 critère(s)": 527,
+    "expérience : EAV à 4 critère(s) (ms)": 4.063,
+    "expérience : table large à 4 critère(s) (ms)": 4.644,
+    "expérience : résultats à 4 critère(s)": 120
   }
 }
