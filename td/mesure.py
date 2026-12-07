@@ -1,6 +1,7 @@
 """Mesurer de la même façon pour tout le monde : plusieurs exécutions, médiane et 95e centile."""
 import statistics
 import multiprocessing
+import platform
 import time
 
 
@@ -32,6 +33,10 @@ def mesurer(operation, n=200, echauffement=10):
 
 def _client(operation, preparer, debut, fin, file):
     """Un client de charge, dans son propre processus : il boucle jusqu'à `fin` et renvoie ses temps."""
+    if isinstance(operation, bytes):              # mode « spawn » (Windows) : fonctions envoyées par cloudpickle
+        import cloudpickle
+        operation = cloudpickle.loads(operation)
+        preparer = cloudpickle.loads(preparer) if preparer is not None else None
     ctx = preparer() if preparer else None
     while time.perf_counter() < debut:            # tous les clients partent ensemble
         time.sleep(0.005)
@@ -50,7 +55,15 @@ def charge(operation, concurrences=(1, 4, 16), duree_s=3.0, preparer=None):
     est bien celle de la base. `preparer()`, s'il est donné, est appelé une fois dans chaque processus et son
     résultat passé à `operation` (par exemple une connexion propre au client). Rend une ligne par niveau.
     """
-    mp = multiprocessing.get_context("fork")     # les fonctions du notebook sont héritées, sans être copiées
+    if platform.system() == "Windows":           # « fork » n'existe pas sous Windows
+        mp = multiprocessing.get_context("spawn")
+        # En « spawn », chaque processus repart de zéro : les fonctions lui sont envoyées par pickle, qui ne sait pas
+        # sérialiser les lambdas d'un notebook. cloudpickle les sérialise par valeur (code et variables utilisées).
+        import cloudpickle
+        operation = cloudpickle.dumps(operation)
+        preparer = cloudpickle.dumps(preparer) if preparer is not None else None
+    else:
+        mp = multiprocessing.get_context("fork") # les fonctions du notebook sont héritées, sans être copiées
     lignes = []
     for c in concurrences:
         file = mp.Queue()

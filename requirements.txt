@@ -8,3 +8,4 @@ neo4j>=5.14
 jupyterlab>=4.0
 nbclient>=0.10
 nbformat>=5.9
+cloudpickle>=3.0
