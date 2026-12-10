@@ -97,5 +97,30 @@
     "expérience : peu loué, 2 sauts, SQL (ms)": 51.792,
     "expérience : peu loué, 3 sauts, Cypher (ms)": 26.643,
     "expérience : peu loué, 3 sauts, SQL (ms)": 912.61
+  },
+  "etape 6": {
+    "ef_search choisi": 320,
+    "rappel@10 à ce réglage": 0.833,
+    "MRR · mots · mots-clés": 1.0,
+    "MRR · mots · intention": 0.62,
+    "MRR · mots · référence": 1.0,
+    "MRR · sens · mots-clés": 0.56,
+    "MRR · sens · intention": 0.64,
+    "MRR · sens · référence": 0.0,
+    "MRR · fusion · mots-clés": 1.0,
+    "MRR · fusion · intention": 0.88,
+    "MRR · fusion · référence": 0.88,
+    "expérience : « tronçonneuse », mots, bonnes réponses dans les 5 premiers": 5,
+    "expérience : « tronçonneuse », sens, bonnes réponses dans les 5 premiers": 0,
+    "expérience : « tronçonneuse », fusion, bonnes réponses dans les 5 premiers": 3,
+    "expérience : « enlever la mousse de la pelouse », mots, bonnes réponses dans les 5 premiers": 0,
+    "expérience : « enlever la mousse de la pelouse », sens, bonnes réponses dans les 5 premiers": 0,
+    "expérience : « enlever la mousse de la pelouse », fusion, bonnes réponses dans les 5 premiers": 0,
+    "expérience : « NF-508 », mots, bonnes réponses dans les 5 premiers": 1,
+    "expérience : « NF-508 », sens, bonnes réponses dans les 5 premiers": 0,
+    "expérience : « NF-508 », fusion, bonnes réponses dans les 5 premiers": 1,
+    "expérience : « tronçonneuse », sens exact, rang de la première bonne réponse": 1441,
+    "expérience : « enlever la mousse de la pelouse », sens exact, rang de la première bonne réponse": 617,
+    "expérience : « NF-508 », sens exact, rang de la première bonne réponse": 2250
   }
 }
