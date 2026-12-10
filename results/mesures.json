@@ -59,5 +59,23 @@
     "expérience : cache de 30 s, tarif périmé (s)": 28.9,
     "expérience : cache de 30 s, lectures MongoDB par seconde": 3.3,
     "expérience : cache de 30 s, échecs de cache (%)": 0.22
+  },
+  "etape 4": {
+    "débit d'écriture (événements par seconde)": 3081,
+    "20 dernières pages d'un client (ms)": 1.656,
+    "requête hors clé avec ALLOW FILTERING (ms)": 42.921,
+    "lecture ONE, 3 nœuds en service": "répond (1.863 ms)",
+    "lecture QUORUM, 3 nœuds en service": "répond (2.32 ms)",
+    "lecture ALL, 3 nœuds en service": "répond (2.441 ms)",
+    "lecture ONE, 2 nœuds en service": "répond (1.564 ms)",
+    "lecture QUORUM, 2 nœuds en service": "répond (1.803 ms)",
+    "lecture ALL, 2 nœuds en service": "ÉCHEC (NoHostAvailable)",
+    "expérience : qui a consulté l'équipement 7, seconde table (ms)": 1.109,
+    "expérience : qui a consulté l'équipement 7, ALLOW FILTERING (ms)": 40.035,
+    "expérience : gain de la seconde table (fois plus rapide)": 36,
+    "expérience : place de consultations_par_client, par copie (Mo)": 1.59,
+    "expérience : place de consultations_par_equipement, par copie (Mo)": 1.81,
+    "expérience : débit d'écriture, seconde table seule (par s)": 2813,
+    "expérience : débit d'écriture, les deux tables en lot LOGGED (par s)": 3075
   }
 }
