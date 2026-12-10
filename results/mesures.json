@@ -122,5 +122,31 @@
     "expérience : « tronçonneuse », sens exact, rang de la première bonne réponse": 1441,
     "expérience : « enlever la mousse de la pelouse », sens exact, rang de la première bonne réponse": 617,
     "expérience : « NF-508 », sens exact, rang de la première bonne réponse": 2250
+  },
+  "etape 7": {
+    "location directe sur quatre bases, 2 articles (ms)": 21.014,
+    "location directe, panne du graphe : locations vues en erreur (sur 20)": 7,
+    "location directe, panne du graphe : incohérences restantes": 7,
+    "location fiable, panne du graphe : locations vues en erreur (sur 20)": 0,
+    "location fiable : événements en attente à la fin de la panne": 7,
+    "location fiable : incohérences avant rattrapage": 34,
+    "location fiable : incohérences après rattrapage": 0,
+    "rattrapage des événements en attente (ms)": 125.7,
+    "location fiable sur quatre bases, 2 articles (ms)": 26.656,
+    "expérience : panne de 3 locations, événements en attente": 3,
+    "expérience : panne de 3 locations, désaccords pendant la panne": 13,
+    "expérience : panne de 3 locations, rattrapage (ms)": 41.1,
+    "expérience : panne de 3 locations, rattrapage par événement (ms)": 13.7,
+    "expérience : panne de 3 locations, désaccords après rattrapage": 0,
+    "expérience : panne de 7 locations, événements en attente": 7,
+    "expérience : panne de 7 locations, désaccords pendant la panne": 34,
+    "expérience : panne de 7 locations, rattrapage (ms)": 135.3,
+    "expérience : panne de 7 locations, rattrapage par événement (ms)": 19.3,
+    "expérience : panne de 7 locations, désaccords après rattrapage": 0,
+    "expérience : panne de 15 locations, événements en attente": 15,
+    "expérience : panne de 15 locations, désaccords pendant la panne": 57,
+    "expérience : panne de 15 locations, rattrapage (ms)": 212.0,
+    "expérience : panne de 15 locations, rattrapage par événement (ms)": 14.1,
+    "expérience : panne de 15 locations, désaccords après rattrapage": 0
   }
 }
