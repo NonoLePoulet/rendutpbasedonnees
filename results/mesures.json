@@ -77,5 +77,25 @@
     "expérience : place de consultations_par_equipement, par copie (Mo)": 1.81,
     "expérience : débit d'écriture, seconde table seule (par s)": 2813,
     "expérience : débit d'écriture, les deux tables en lot LOGGED (par s)": 3075
+  },
+  "etape 5": {
+    "2 sauts, Cypher (ms)": 5.825,
+    "2 sauts, SQL (ms)": 99.603,
+    "3 sauts, Cypher (ms)": 104.138,
+    "3 sauts, SQL (ms)": 1863.012,
+    "« ponceuse pour la terrasse » : équipements pour la terrasse parmi 50 trouvés par le nom": 21,
+    "équipements pour la terrasse introuvables par le nom": 337,
+    "expérience : très loué, clients distincts": 27,
+    "expérience : très loué, chemins à 2 sauts": 636,
+    "expérience : très loué, 2 sauts, Cypher (ms)": 6.271,
+    "expérience : très loué, 2 sauts, SQL (ms)": 53.343,
+    "expérience : très loué, 3 sauts, Cypher (ms)": 93.97,
+    "expérience : très loué, 3 sauts, SQL (ms)": 6224.102,
+    "expérience : peu loué, clients distincts": 2,
+    "expérience : peu loué, chemins à 2 sauts": 41,
+    "expérience : peu loué, 2 sauts, Cypher (ms)": 3.845,
+    "expérience : peu loué, 2 sauts, SQL (ms)": 51.792,
+    "expérience : peu loué, 3 sauts, Cypher (ms)": 26.643,
+    "expérience : peu loué, 3 sauts, SQL (ms)": 912.61
   }
 }
