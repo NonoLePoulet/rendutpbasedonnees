@@ -6,3 +6,12 @@ dump.rdb
 
 # Énoncé du projet (non versionné)
 Projet_TP_dirige_LocaPro.pdf
+
+# Environnement virtuel Python
+venv/
+
+# Métadonnées Windows (copie vers WSL)
+*:Zone.Identifier
+
+# Configuration VS Code
+.vscode/
